@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Tapish12516/LEETCODE-SOLUTIONS-DSA/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/Tapish12516/LEETCODE-SOLUTIONS-DSA/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Tapish12516/LEETCODE-SOLUTIONS-DSA/tree/master/0069-sqrtx) |
+| [0070-climbing-stairs](https://github.com/Tapish12516/LEETCODE-SOLUTIONS-DSA/tree/master/0070-climbing-stairs) |
 | [0172-factorial-trailing-zeroes](https://github.com/Tapish12516/LEETCODE-SOLUTIONS-DSA/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/Tapish12516/LEETCODE-SOLUTIONS-DSA/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Tapish12516/LEETCODE-SOLUTIONS-DSA/tree/master/0204-count-primes) |
@@ -388,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/Tapish12516/LEETCODE-SOLUTIONS-DSA/tree/master/0053-maximum-subarray) |
+| [0070-climbing-stairs](https://github.com/Tapish12516/LEETCODE-SOLUTIONS-DSA/tree/master/0070-climbing-stairs) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Tapish12516/LEETCODE-SOLUTIONS-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Tapish12516/LEETCODE-SOLUTIONS-DSA/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0907-sum-of-subarray-minimums](https://github.com/Tapish12516/LEETCODE-SOLUTIONS-DSA/tree/master/0907-sum-of-subarray-minimums) |
@@ -722,4 +724,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0173-binary-search-tree-iterator](https://github.com/Tapish12516/LEETCODE-SOLUTIONS-DSA/tree/master/0173-binary-search-tree-iterator) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/Tapish12516/LEETCODE-SOLUTIONS-DSA/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
