@@ -165,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/Tapish12516/LEETCODE-SOLUTIONS-DSA/tree/master/0204-count-primes) |
 | [0231-power-of-two](https://github.com/Tapish12516/LEETCODE-SOLUTIONS-DSA/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/Tapish12516/LEETCODE-SOLUTIONS-DSA/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Tapish12516/LEETCODE-SOLUTIONS-DSA/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/Tapish12516/LEETCODE-SOLUTIONS-DSA/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Tapish12516/LEETCODE-SOLUTIONS-DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Tapish12516/LEETCODE-SOLUTIONS-DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -772,4 +773,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Tapish12516/LEETCODE-SOLUTIONS-DSA/tree/master/0070-climbing-stairs) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Tapish12516/LEETCODE-SOLUTIONS-DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
